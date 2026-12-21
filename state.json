@@ -955,5 +955,6 @@
     }
   },
   "keyboard_ready": true,
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
