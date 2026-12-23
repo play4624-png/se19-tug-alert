@@ -300,7 +300,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "서19,광18"
+        "배정예선": "도15,구21"
       },
       "KANG HUA 7|2026/12/24 08:00|PS-3|KYM-2|#1": {
         "선박명": "KANG HUA 7",
@@ -1207,6 +1207,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "5cc6dc40ced297db74058da12a70748a3d73c5a803addec0101f4b25d2c32208": 1798056933.352937
+  },
   "telegram_offset": 605878337
 }
