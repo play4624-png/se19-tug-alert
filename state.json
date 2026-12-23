@@ -1243,8 +1243,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "ea0f35459da9c28e8517ee88cd17db0f8717eed289891584140b367011147f82": 1798020044.979867
-  },
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
