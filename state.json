@@ -230,7 +230,7 @@
         "Work": "DE",
         "B": "-",
         "B/T": "N",
-        "배정예선": "한21,오17"
+        "배정예선": "한21,광18"
       },
       "WOO HYEON|2026/12/25 01:30|PS-3|NCP-2|#1": {
         "선박명": "WOO HYEON",
@@ -242,7 +242,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "서19,광18"
+        "배정예선": "서19,오17"
       },
       "POS SHANGHAI|2026/12/25 02:00|CTN-16|PS-3|#1": {
         "선박명": "POS SHANGHAI",
@@ -934,7 +934,8 @@
   "recent_alerts": {
     "d43dee9aef406dd5080aeab9e080aaef508bdb776b526c0237dfc9dfb1dc37b1": 1798120524.717214,
     "8fd685fb79928145feb7ca7bfd065ba09789c80e0a9c1f291f01834be8097100": 1798121731.994322,
-    "e19ddd4d40a6c626aca5d14af9c6342aad4c31d2ef523d694f278da3f4b6c63f": 1798121732.486522
+    "e19ddd4d40a6c626aca5d14af9c6342aad4c31d2ef523d694f278da3f4b6c63f": 1798121732.486522,
+    "9a99d970dac6f8cc457efc355cc567a8bb9363ea0fcfe47e70a0d72a2e98b570": 1798122030.321109
   },
   "telegram_offset": 605878337
 }
