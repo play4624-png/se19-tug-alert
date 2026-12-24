@@ -256,6 +256,18 @@
         "B/T": "N",
         "배정예선": "구18,강13"
       },
+      "KEOJE ESION|2026/12/25 01:10|GSP-1|WA-B|#1": {
+        "선박명": "KEOJE ESION",
+        "총톤수": "1,972",
+        "흘수": "0",
+        "요청일시": "2026/12/25 01:10",
+        "시작점": "GSP-1",
+        "종료점": "WA-B",
+        "Work": "DE",
+        "B": "-",
+        "B/T": "N",
+        "배정예선": "한21,서19"
+      },
       "POS SHANGHAI|2026/12/25 02:00|CTN-16|PS-3|#1": {
         "선박명": "POS SHANGHAI",
         "총톤수": "9,945",
@@ -955,6 +967,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "d43dee9aef406dd5080aeab9e080aaef508bdb776b526c0237dfc9dfb1dc37b1": 1798120524.717214
+  },
   "telegram_offset": 605878337
 }
