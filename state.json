@@ -1015,11 +1015,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "a9b9c41bb4dad7bfbf15c6523de61fc0ef5aee81aa19a185f053a6034f7bfa1b": 1798108246.028899,
-    "29ea7cdd27f9d3b205612582dd87f7c2efc4f828ca8252569e85f7e4dfbc1ec1": 1798108246.510405,
-    "dc9eca1dd127c1b844b5fa2adb59decdfbf55418d17423fe3d3c96d272eec99b": 1798108247.125626,
-    "43fa71e7a4cb8fdee591a3b876bc5d188d50577339e36443c2657164512f4733": 1798108247.60002
-  },
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
