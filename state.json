@@ -228,7 +228,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "오17"
+        "배정예선": "서19"
       },
       "GOLDEN GRACE HANA|2026/12/25 07:00|JH-3|WA-A|#1": {
         "선박명": "GOLDEN GRACE HANA",
@@ -1148,7 +1148,8 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "28b3140627fa92d851ce882ba8f85da8798dea58ebd65e58125b6e12eba09366": 1798144535.750759
+    "28b3140627fa92d851ce882ba8f85da8798dea58ebd65e58125b6e12eba09366": 1798144535.750759,
+    "a9ff68f9b1b2be68c1fdecf29df58a2933ccb30dff069b9b2e47804701edd1a3": 1798145744.57399
   },
   "telegram_offset": 605878337
 }
