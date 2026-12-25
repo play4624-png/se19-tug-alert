@@ -360,7 +360,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "광13"
+        "배정예선": "광13,남19"
       },
       "CIELO ROSSO|2026/12/25 17:30|SP-2|PS-3|#1": {
         "선박명": "CIELO ROSSO",
@@ -1267,9 +1267,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "b66528840ef53c4485410df479ff5fbb9ca08dc687bccd43bf5d47be2014f013": 1798176031.002716,
-    "5d5a69e1be124240e21a1c42480510d27f8f960c09db097d66e265a73a243c36": 1798176031.535312
-  },
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
