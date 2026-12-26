@@ -252,7 +252,7 @@
         "Work": "BE",
         "B": "-",
         "B/T": "Y",
-        "배정예선": ""
+        "배정예선": "양19"
       },
       "SAEHAN ASTRO|2026/12/27 09:30|GSU-3|PS-3|#1": {
         "선박명": "SAEHAN ASTRO",
@@ -408,7 +408,7 @@
         "Work": "DE",
         "B": "-",
         "B/T": "N",
-        "배정예선": "서19"
+        "배정예선": "구21"
       },
       "PAN COSMOS|2026/12/27 11:30|PS-1|KYM-5|#1": {
         "선박명": "PAN COSMOS",
@@ -1076,7 +1076,8 @@
   },
   "keyboard_ready": true,
   "recent_alerts": {
-    "9bd13d3f3af1b94f2eb733b0fe39f586834c57dbae289f6eb9ba8d95fa80fd96": 1798323328.934961
+    "9bd13d3f3af1b94f2eb733b0fe39f586834c57dbae289f6eb9ba8d95fa80fd96": 1798323328.934961,
+    "5b4efddb0f983845784b476639e546e2e1edc076d78172c0d16dcbe1aaba3cd0": 1798323630.57379
   },
   "telegram_offset": 605878337
 }
