@@ -1363,8 +1363,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "19481641876bd9baf8ddf16a486f7280296ce3db5e5d66015b0cabce468e0e6a": 1798254050.074872
-  },
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
