@@ -144,7 +144,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "도15,광18"
+        "배정예선": "서19,광18"
       },
       "GOLDEN CREATION|2026/12/27 07:30|WA-B|GSP-3|#1": {
         "선박명": "GOLDEN CREATION",
@@ -1077,7 +1077,8 @@
   "keyboard_ready": true,
   "recent_alerts": {
     "9bd13d3f3af1b94f2eb733b0fe39f586834c57dbae289f6eb9ba8d95fa80fd96": 1798323328.934961,
-    "5b4efddb0f983845784b476639e546e2e1edc076d78172c0d16dcbe1aaba3cd0": 1798323630.57379
+    "5b4efddb0f983845784b476639e546e2e1edc076d78172c0d16dcbe1aaba3cd0": 1798323630.57379,
+    "aab2c3f5aef901a0c00c84002fec7bb01d8b4212d611e0ffc40c060a91319db7": 1798324527.147498
   },
   "telegram_offset": 605878337
 }
