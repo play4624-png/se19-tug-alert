@@ -156,7 +156,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "N",
-        "배정예선": "호37,광18"
+        "배정예선": "서19,호17"
       },
       "GOLDEN BRIDGE HANA|2026/12/28 09:00|PCH-1|WA-A|#1": {
         "선박명": "GOLDEN BRIDGE HANA",
@@ -931,6 +931,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "6c6b3269aacd81b3a62dd46c218fb4fe9bf34e33fca5d9aa004643bea9220277": 1798408843.926994
+  },
   "telegram_offset": 605878337
 }
