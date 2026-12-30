@@ -276,7 +276,7 @@
         "Work": "BE",
         "B": "-",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서19"
       },
       "SUSEONG NO.7|2026/12/30 14:00|TCP-2|TCP-2|#1": {
         "선박명": "SUSEONG NO.7",
@@ -1063,6 +1063,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "4bd31ed520f66bab489f667b3a096957c0ae735fd2879c529b3df3777b895ee5": 1798604133.250053
+  },
   "telegram_offset": 605878337
 }
