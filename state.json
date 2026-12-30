@@ -84,7 +84,7 @@
         "Work": "DE",
         "B": "-",
         "B/T": "N",
-        "배정예선": ""
+        "배정예선": "서19,화19"
       },
       "FC ADONIS|2026/12/31 01:30|WA-B|GSP-3|#1": {
         "선박명": "FC ADONIS",
@@ -1147,6 +1147,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "1af8dc5fc5027f13628792b0bb452c50b517ffdf492ea6d55cec446f4cce89eb": 1798644033.733637
+  },
   "telegram_offset": 605878337
 }
