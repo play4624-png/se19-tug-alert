@@ -132,7 +132,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "Y",
-        "배정예선": "서19,남19"
+        "배정예선": ""
       },
       "ZHEN XIN|2026/12/31 03:00|KYP-6|PS-3|#1": {
         "선박명": "ZHEN XIN",
@@ -1173,7 +1173,8 @@
   "keyboard_ready": true,
   "recent_alerts": {
     "94d9dde046f978cd412f2b5a74b8394c1320a666f24a7b0b97f12ff37a8ab939": 1798647333.3564,
-    "15120bd18a34ad4a1b8e1e02eeae20ff1252b34541dc2815f6562c33c6fc9f6c": 1798648158.982005
+    "15120bd18a34ad4a1b8e1e02eeae20ff1252b34541dc2815f6562c33c6fc9f6c": 1798648158.982005,
+    "5224cfc36edd32c4f9505a408591edbee28474578b148f02b1e6a9cc895f71e4": 1798648830.814381
   },
   "telegram_offset": 605878337
 }
