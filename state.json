@@ -216,7 +216,7 @@
         "Work": "BE",
         "B": "P",
         "B/T": "",
-        "배정예선": "서19"
+        "배정예선": "서19,광18"
       },
       "KAN WO|2027/01/02 05:00|GSU-2|PS-3|#1": {
         "선박명": "KAN WO",
@@ -1135,6 +1135,8 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {},
+  "recent_alerts": {
+    "40d4c376379e9d2acb4381223913c4d4dc893eda3f65ee4bc4794fd1bef4eb38": 1798816829.827425
+  },
   "telegram_offset": 605878337
 }
