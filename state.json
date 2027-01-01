@@ -1180,6 +1180,18 @@
         "B/T": "N",
         "배정예선": ""
       },
+      "LADY GAS|2027/01/02 21:00|WA-A|PCH-2|#1": {
+        "선박명": "LADY GAS",
+        "총톤수": "3,435",
+        "흘수": "4.5",
+        "요청일시": "2027/01/02 21:00",
+        "시작점": "WA-A",
+        "종료점": "PCH-2",
+        "Work": "BE",
+        "B": "P",
+        "B/T": "N",
+        "배정예선": ""
+      },
       "MSC SVEVA|2027/01/02 23:00|CTN-13|PS-2|#1": {
         "선박명": "MSC SVEVA",
         "총톤수": "192,237",
@@ -1207,9 +1219,6 @@
     }
   },
   "keyboard_ready": true,
-  "recent_alerts": {
-    "0310c1bdd26feb6bcdcffb85dd23a3b086fa7f5fdcca63c7ef57eb7d4bd99fa3": 1798768522.745647,
-    "54773e24953a356bfe1c50caadc05f9bb812f6ff67c0e8ac7f0c9caff97dd83d": 1798768523.202878
-  },
+  "recent_alerts": {},
   "telegram_offset": 605878337
 }
